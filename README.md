@@ -2,9 +2,11 @@
 
 A curated discovery engine for Model Context Protocol (MCP) servers: installation guides, security profiles and configuration snippets.
 
-[INSTRUCTIONS](./INSTRUCTIONS.md) • [TEMPLATE](./TEMPLATE.md)
+- [INSTRUCTIONS](./INSTRUCTIONS.md) 
+- [TEMPLATE](./TEMPLATE.md) 
+- [DOCS](https://Zayan-Mohamed.github.io/mcp-registry)
 
-![Registry Status](https://img.shields.io/badge/Registry-Healthy-green) [📘 Docs](https://<YOUR_ORG>.github.io/mcp-registry)
+![Registry Status](https://img.shields.io/badge/Registry-Healthy-green)  
 
 ## Master List
 
