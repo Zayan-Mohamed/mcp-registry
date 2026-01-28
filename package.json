@@ -1,0 +1,14 @@
+{
+  "name": "mcp-registry",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "validate": "node ./scripts/validate_snippets.js",
+    "check-md": "node ./scripts/check_markdown.js",
+    "test": "npm run validate && npm run check-md"
+  },
+  "devDependencies": {
+    "ajv": "^8.12.0",
+    "glob": "^8.1.0"
+  }
+}

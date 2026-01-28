@@ -1,0 +1,16 @@
+site_name: "MCP Registry"
+site_description: "Essential MCP Server Registry — documentation"
+site_author: "MCP Contributors"
+nav:
+  - Home: index.md
+  - Compact Index: compact_index.md
+  - Categories:
+      - Knowledge Retrieval: knowledge-retrieval.md
+      - Vector Stores: vector-stores.md
+      - Data Stores: data-stores.md
+      - Search / Indexing: search.md
+      - ML Servers: ml-servers.md
+      - Infrastructure: infra.md
+theme:
+  name: material
+plugins: []
