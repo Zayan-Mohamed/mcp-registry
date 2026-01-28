@@ -16,7 +16,7 @@
         <link rel="prev" href="..">
       
       
-        <link rel="next" href="../knowledge-retrieval/">
+        <link rel="next" href="../developers/">
       
       
         
@@ -223,6 +223,33 @@
   
   
   
+    <li class="md-nav__item">
+      <a href="../developers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
     
     
     
@@ -232,10 +259,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
             
   
   
@@ -253,8 +280,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -476,33 +503,194 @@
 
 <h1 id="compact-index-quick-reference">Compact Index — Quick Reference</h1>
 <p>(Adapted from repository master list)</p>
-<p>| Name               | Category            | Primary Capability                 | Install (short)                       | Security Rating |
-| ------------------ | ------------------- | ---------------------------------- | ------------------------------------- | --------------- | ---- |
-| Claude Desktop     | Knowledge Retrieval | Local semantic search              | <code>npx claude-desktop install -y</code>       | Medium          |
-| Cursor             | Knowledge Retrieval | Streaming retrieval &amp; UI           | <code>curl -sSL https://install.cursor.dev | bash</code>           | High |
-| Qdrant             | Vector Stores       | Production vector database         | <code>docker run qdrant/qdrant</code>            | High            |
-| Pinecone           | Vector Stores       | Hosted vector DB                   | <code>npx @pinecone/cli install -y</code>        | High            |
-| Milvus             | Vector Stores       | Scalable vector store              | <code>docker run milvusdb/milvus</code>          | High            |
-| Weaviate           | Vector Stores       | Schema driven vectors              | <code>docker run weaviate</code>                 | High            |
-| Chroma             | Vector Stores       | Embedded vector DB                 | <code>pip install chromadb</code>                | Low             |
-| FAISS              | Vector Stores (lib) | Local similarity library           | <code>pip install faiss-cpu</code>               | Low             |
-| Redis Stack        | Vector Stores       | In-memory vector search            | <code>docker run redis/redis-stack</code>        | High            |
-| Postgres           | Data Stores         | Relational DB                      | <code>docker run postgres</code>                 | High            |
-| CockroachDB        | Data Stores         | Distributed SQL                    | <code>docker run cockroachdb/cockroach</code>    | High            |
-| Supabase           | Data Stores         | Managed Postgres + realtime        | <code>npx supabase init -y</code>                | High            |
-| DuckDB             | Data Stores         | Local analytical DB                | <code>pip install duckdb</code>                  | Medium          |
-| ClickHouse         | Data Stores         | Columnar analytics                 | <code>docker run yandex/clickhouse-server</code> | Medium          |
-| SQLite             | Data Stores         | Embedded SQL                       | <code>apt install sqlite3 -y</code>              | Low             |
-| Elasticsearch      | Search              | Full-text &amp; vector search          | <code>docker run elasticsearch</code>            | High            |
-| Typesense          | Search              | Instant search                     | <code>docker run typesense/typesense</code>      | High            |
-| Vespa              | Search              | Scalable hybrid serving            | <code>docker run vespaengine/vespa</code>        | High            |
-| Jupyter Server     | ML Servers          | Notebook server                    | <code>pip install jupyterlab</code>              | High            |
-| Ollama             | ML Servers          | Local LLM hosting                  | <code>brew install ollama</code>                 | Medium          |
-| Llama.cpp          | ML Servers          | Local inference runtime            | <code>git clone ... &amp;&amp; make</code>               | Medium          |
-| TensorFlow Serving | ML Servers          | Model serving                      | <code>docker run tensorflow/serving</code>       | Medium          |
-| MinIO              | Infra               | S3-compatible storage              | <code>docker run minio/minio</code>              | Medium          |
-| Kafka              | Infra               | Streaming platform                 | <code>docker run confluentinc/cp-kafka</code>    | High            |
-| LocalStack         | Infra               | AWS emulator for integration tests | <code>docker run localstack/localstack</code>    | Low             |</p>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Category</th>
+<th>Primary Capability</th>
+<th>Install (short)</th>
+<th>Security Rating</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude Desktop</td>
+<td>Knowledge Retrieval</td>
+<td>Local semantic search</td>
+<td><code>npx claude-desktop install -y</code></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Cursor</td>
+<td>Knowledge Retrieval</td>
+<td>Streaming retrieval &amp; UI</td>
+<td><code>curl -sSL https://install.cursor.dev &amp;#124; bash</code></td>
+<td>High</td>
+</tr>
+<tr>
+<td>Qdrant</td>
+<td>Vector Stores</td>
+<td>Production vector database</td>
+<td><code>docker run qdrant/qdrant</code></td>
+<td>High</td>
+</tr>
+<tr>
+<td>Pinecone</td>
+<td>Vector Stores</td>
+<td>Hosted vector DB</td>
+<td><code>npx @pinecone/cli install -y</code></td>
+<td>High</td>
+</tr>
+<tr>
+<td>Milvus</td>
+<td>Vector Stores</td>
+<td>Scalable vector store</td>
+<td><code>docker run milvusdb/milvus</code></td>
+<td>High</td>
+</tr>
+<tr>
+<td>Weaviate</td>
+<td>Vector Stores</td>
+<td>Schema driven vectors</td>
+<td><code>docker run weaviate</code></td>
+<td>High</td>
+</tr>
+<tr>
+<td>Chroma</td>
+<td>Vector Stores</td>
+<td>Embedded vector DB</td>
+<td><code>pip install chromadb</code></td>
+<td>Low</td>
+</tr>
+<tr>
+<td>FAISS</td>
+<td>Vector Stores (lib)</td>
+<td>Local similarity library</td>
+<td><code>pip install faiss-cpu</code></td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Redis Stack</td>
+<td>Vector Stores</td>
+<td>In-memory vector search</td>
+<td><code>docker run redis/redis-stack</code></td>
+<td>High</td>
+</tr>
+<tr>
+<td>Postgres</td>
+<td>Data Stores</td>
+<td>Relational DB</td>
+<td><code>docker run postgres</code></td>
+<td>High</td>
+</tr>
+<tr>
+<td>CockroachDB</td>
+<td>Data Stores</td>
+<td>Distributed SQL</td>
+<td><code>docker run cockroachdb/cockroach</code></td>
+<td>High</td>
+</tr>
+<tr>
+<td>Supabase</td>
+<td>Data Stores</td>
+<td>Managed Postgres + realtime</td>
+<td><code>npx supabase init -y</code></td>
+<td>High</td>
+</tr>
+<tr>
+<td>DuckDB</td>
+<td>Data Stores</td>
+<td>Local analytical DB</td>
+<td><code>pip install duckdb</code></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>ClickHouse</td>
+<td>Data Stores</td>
+<td>Columnar analytics</td>
+<td><code>docker run yandex/clickhouse-server</code></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>SQLite</td>
+<td>Data Stores</td>
+<td>Embedded SQL</td>
+<td><code>apt install sqlite3 -y</code></td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Elasticsearch</td>
+<td>Search</td>
+<td>Full-text &amp; vector search</td>
+<td><code>docker run elasticsearch</code></td>
+<td>High</td>
+</tr>
+<tr>
+<td>Typesense</td>
+<td>Search</td>
+<td>Instant search</td>
+<td><code>docker run typesense/typesense</code></td>
+<td>High</td>
+</tr>
+<tr>
+<td>Vespa</td>
+<td>Search</td>
+<td>Scalable hybrid serving</td>
+<td><code>docker run vespaengine/vespa</code></td>
+<td>High</td>
+</tr>
+<tr>
+<td>Jupyter Server</td>
+<td>ML Servers</td>
+<td>Notebook server</td>
+<td><code>pip install jupyterlab</code></td>
+<td>High</td>
+</tr>
+<tr>
+<td>Ollama</td>
+<td>ML Servers</td>
+<td>Local LLM hosting</td>
+<td><code>brew install ollama</code></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Llama.cpp</td>
+<td>ML Servers</td>
+<td>Local inference runtime</td>
+<td><code>git clone ... &amp;&amp; make</code></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>TensorFlow Serving</td>
+<td>ML Servers</td>
+<td>Model serving</td>
+<td><code>docker run tensorflow/serving</code></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>MinIO</td>
+<td>Infra</td>
+<td>S3-compatible storage</td>
+<td><code>docker run minio/minio</code></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Kafka</td>
+<td>Infra</td>
+<td>Streaming platform</td>
+<td><code>docker run confluentinc/cp-kafka</code></td>
+<td>High</td>
+</tr>
+<tr>
+<td>LocalStack</td>
+<td>Infra</td>
+<td>AWS emulator for integration tests</td>
+<td><code>docker run localstack/localstack</code></td>
+<td>Low</td>
+</tr>
+</tbody>
+</table>
 
 
 
