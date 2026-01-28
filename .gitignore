@@ -1,0 +1,12 @@
+site/
+node_modules/
+.vscode/
+.DS_Store
+.env
+*.log
+dist/
+build/
+coverage/
+.tmp/
+.idea/
+*.iml

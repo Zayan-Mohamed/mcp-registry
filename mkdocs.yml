@@ -4,6 +4,7 @@ site_author: "MCP Contributors"
 nav:
   - Home: index.md
   - Compact Index: compact_index.md
+  - Developers: developers.md
   - Categories:
       - Knowledge Retrieval: knowledge-retrieval.md
       - Vector Stores: vector-stores.md

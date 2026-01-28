@@ -10,9 +10,9 @@
 
 ## Quick-Start
 
-| Compatibility | Install                               | Run   | Notes          |
-| ------------- | ------------------------------------- | ----- | -------------- | -------------------------------------- |
-| Cloud, Docker | `curl -sSL https://install.cursor.dev | bash` | `cursor start` | Use `CURSOR_API_KEY` for secure access |
+| Compatibility | Install Command                                | Run Command    | Notes                                  |
+| ------------- | ---------------------------------------------- | -------------- | -------------------------------------- |
+| Cloud, Docker | `curl -sSL https://install.cursor.dev \| bash` | `cursor start` | Use `CURSOR_API_KEY` for secure access |
 
 ## Security Profile
 
