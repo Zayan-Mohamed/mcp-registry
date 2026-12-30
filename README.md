@@ -15,6 +15,7 @@ A curated discovery engine for Model Context Protocol (MCP) servers: installatio
 - [Overview](./knowledge-retrieval/overview.md) — Summary and recommendations for retrieval tools.
 - [Claude Desktop](./knowledge-retrieval/claude-desktop.md) — Local-first connector for semantic search.
 - [Cursor](./knowledge-retrieval/cursor.md) — Streaming retrieval & developer UI.
+- [Altworthy](./knowledge-retrieval/altworthy.md) — Compare software alternatives by ownership, price and license with dated sources.
 
 ### Vector Stores
 
